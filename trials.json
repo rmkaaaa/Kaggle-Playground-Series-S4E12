@@ -5,5 +5,6 @@
   "capped": 1.1714591846060038,
   "only_Age": 1.1752759200276202,
   "only_Gender": 1.175199490619834,
-  "only_Annual Income": 1.1742718577843545
+  "only_Annual Income": 1.1742718577843545,
+  "only_Marital Status": 1.1750512661156922
 }
